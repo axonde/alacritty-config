@@ -1,0 +1,46 @@
+[window]
+decorations = "Full"
+opacity = 0.82
+blur = true
+padding.x = 10
+padding.y = 10
+option_as_alt = 'Both'
+
+[font]
+normal.family = "Hack Nerd Font Propo"
+size = 17
+
+[colors]
+cursor.text = "#012340"
+cursor.cursor = "#04D939"
+
+[cursor]
+style.blinking = "Always"
+
+[mouse]
+hide_when_typing = true
+
+[[keyboard.bindings]]
+key = "Back"
+mods = "Command"
+chars = "\u0015" # Delete the entire line
+
+[[keyboard.bindings]]
+key = "Left"
+mods = "Alt"
+chars = "\u001BB" # Move cursor one word left
+
+[[keyboard.bindings]]
+key = "Right"
+mods = "Alt"
+chars = "\u001bf" # Move cursor one word right
+
+[[keyboard.bindings]]
+key = "Left"
+mods = "Command"
+chars = "\u001bOH" # Go to the beginning of the line
+
+[[keyboard.bindings]]
+key = "Right"
+mods = "Command"
+chars = "\u001bOF" # Go to the end of the line
